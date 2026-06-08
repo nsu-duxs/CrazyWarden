@@ -1,0 +1,13 @@
+modLoader="javafml"
+loaderVersion="[4,)" # <- Altere o 21 para 4 aqui!
+license="MIT"
+
+# Permite que jogadores entrem no servidor sem precisar baixar o mod
+displayTest="IGNORE_SERVER_VERSION"
+
+[[mods]]
+modId="crazywarden"
+version="1.0.0"
+displayName="Crazy Warden Drops"
+authors="Seu Nome"
+description="Mod de servidor que faz o Warden dropar qualquer item na dimensao dos dragoes."

@@ -1,0 +1,13 @@
+{
+  "itemGroup.crazywaeden": "Example Mod Tab",
+  "block.crazywaeden.example_block": "Example Block",
+  "item.crazywaeden.example_item": "Example Item",
+
+  "crazywaeden.configuration.title": "CrazyWaeden Configs",
+  "crazywaeden.configuration.section.crazywaeden.common.toml": "CrazyWaeden Configs",
+  "crazywaeden.configuration.section.crazywaeden.common.toml.title": "CrazyWaeden Configs",
+  "crazywaeden.configuration.items": "Item List",
+  "crazywaeden.configuration.logDirtBlock": "Log Dirt Block",
+  "crazywaeden.configuration.magicNumberIntroduction": "Magic Number Text",
+  "crazywaeden.configuration.magicNumber": "Magic Number"
+}
